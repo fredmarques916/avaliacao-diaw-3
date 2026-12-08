@@ -1,0 +1,22 @@
+# Variaveis de ambiente e credenciais locais (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+*.secret
+application-local.properties
+application-local.yml
+
+# Logs e arquivos temporarios
+*.log
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Build outputs
+target/
+dist/
+node_modules/
