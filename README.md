@@ -1,5 +1,3 @@
----
-
 # 🎓 Sistema de Matrículas Universitário — DIAW (PUC Minas)
 
 > [!NOTE]
@@ -265,7 +263,7 @@ flowchart LR
         UC_DISC(("UC03 - Gerenciar Disciplinas"))
         UC_PESSOAS(("UC04 - Gerenciar Professores e Alunos"))
         UC_CURRICULO(("UC05 - Gerenciar Currículo e Abrir/Fechar Período"))
-        UC_ENCERRAR(("UC06 - Encerrar Período de Matrículas\n(Cancelar < 3 / Ativar >= 3)"))
+        UC_ENCERRAR(("UC06 - Encerrar Período de Matrículas\n(Cancelar menos de 3 / Ativar 3 ou mais)"))
         UC_AUDIT(("UC07 - Auditar Notificações de Cobrança"))
 
         UC_OFERTA(("UC08 - Visualizar Disciplinas do Semestre"))
@@ -297,10 +295,10 @@ flowchart LR
     Professor --> UC_TURMAS
     Professor --> UC_LISTA_ALUNOS
 
-    UC_MATRICULAR -. "<<include>>" .-> UC_NOTIFICAR
-    UC_CANCELAR -. "<<include>>" .-> UC_NOTIFICAR
-    UC_ENCERRAR -. "<<extend>>" .-> UC_NOTIFICAR
-    UC_LISTA_ALUNOS -. "<<include>>" .-> UC_TURMAS
+    UC_MATRICULAR -. "«include»" .-> UC_NOTIFICAR
+    UC_CANCELAR -. "«include»" .-> UC_NOTIFICAR
+    UC_ENCERRAR -. "«extend»" .-> UC_NOTIFICAR
+    UC_LISTA_ALUNOS -. "«include»" .-> UC_TURMAS
 
     UC_NOTIFICAR --> Cobranca
 ```
